@@ -1,10 +1,15 @@
-# Daily Dev Tip
+# 🏁 DAILY PIT WALL
 
-A new tip every morning, auto-updated by GitHub Actions.
+> *A new race-engineering lesson for devs, every day at 11:00 AM EAT*
 
 <!-- TIP-START -->
-**2026-12-27** — Name variables for what they ARE, not what they DO. `userAge` beats `x`.
 <!-- TIP-END -->
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Team-Scenema_Racing-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Engine-GitHub_Actions-black?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Driver-pappy-orange?style=for-the-badge" />
+</p>
+
 ---
-*Built with GitHub Actions*
+*Box, box. New tyres, new tip.*
