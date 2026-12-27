@@ -1,0 +1,40 @@
+name: Daily Dev Tip
+
+on:
+  schedule:
+    - cron: '0 6 * * *'  # 6am UTC = 9am EAT
+  workflow_dispatch: # lets you run it manually to test
+
+permissions:
+  contents: write
+
+jobs:
+  update-tip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAT_TOKEN }}
+
+      - name: Update README with today's tip
+        run: |
+          python3 -c "
+          import json, datetime
+          tips = json.load(open('tips.json'))
+          day = datetime.date.today().timetuple().tm_yday
+          tip = tips[day % len(tips)]
+          today = datetime.date.today().isoformat()
+          readme = open('README.md').read()
+          new_section = f'<!-- TIP-START -->\n**{today}** — {tip}\n<!-- TIP-END -->'
+          import re
+          new_readme = re.sub(r'<!-- TIP-START -->.*?<!-- TIP-END -->', new_section, readme, flags=re.DOTALL)
+          open('README.md','w').write(new_readme)
+          "
+
+      - name: Commit
+        run: |
+          git config user.name "pappycodes"
+          git config user.email "abrahamrodgers2@gmail.com"
+          git add README.md
+          git commit -m "chore: daily tip for $(date +%F)" || exit 0
+          git push
