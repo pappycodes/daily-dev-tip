@@ -6,7 +6,7 @@
 <!-- TIP-END -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Team-Scenema_Racing-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Team-Scuderiri🏎️?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Engine-GitHub_Actions-black?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Driver-pappy-orange?style=for-the-badge" />
 </p>
