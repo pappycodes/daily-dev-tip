@@ -1,0 +1,12 @@
+[
+  "Write code for humans first, computers second. If you can't read it in 6 months, it's wrong.",
+  "Name variables for what they ARE, not what they DO. `userAge` beats `x`.",
+  "If a function needs more than 3 parameters, it probably needs an object.",
+  "Commit small, commit often. A 20-line commit is easier to review than a 500-line one.",
+  "Don't comment WHAT the code does, comment WHY it does it.",
+  "Learn to use the debugger. print() debugging doesn't scale.",
+  "Delete code fearlessly. Git remembers it for you.",
+  "Test the unhappy path first. Users will always find it.",
+  "DRY is good, but duplicated code is better than the wrong abstraction.",
+  "Read error messages fully. 90% of bugs are in the first line you skipped."
+]
