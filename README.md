@@ -3,6 +3,19 @@
 > *A new race-engineering lesson for devs, every day at 09:00 AM EAT*
 
 <!-- TIP-START -->
+<table align="center"><tr><td align="center" width="700">
+
+### MERCEDES-AMG PETRONAS | LAP 361
+
+#### 27 December 2026
+
+> *Every tenth counts. In F1 and in code. That 200ms you save matters.*
+
+**— Toto Wolff**
+
+📻 **Team Radio:** Box, box. Tip delivered. Push now. Still we rise.
+
+</td></tr></table>
 <!-- TIP-END -->
 
 <p align="center">
