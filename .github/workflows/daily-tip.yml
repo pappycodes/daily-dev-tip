@@ -1,9 +1,9 @@
-name: Daily Dev Tip
+name: Daily Pit Wall
 
 on:
   schedule:
-    - cron: '0 6 * * *'  # 6am UTC = 9am EAT
-  workflow_dispatch: # lets you run it manually to test
+    - cron: '0 6 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,36 +16,13 @@ jobs:
         with:
           token: ${{ secrets.PAT_TOKEN }}
 
-      - name: Update README with today's tip
-        run: |
-          python3 -c "
-          import json, datetime
-          tips = json.load(open('tips.json'))
-          day = datetime.date.today().timetuple().tm_yday
-          tip = tips[day % len(tips)]
-          today = datetime.date.today().isoformat()
-          readme = open('README.md').read()
-          card = f'''<!-- TIP-START -->
-<table align="center"><tr><td align="center" width="700">
-
-### 🏁 MERCEDES-AMG PETRONAS | LAP {day}
-
-#### {today}
-
-> *{tip}*
-
-📻 **Team Radio:** Box, box. Tip delivered. Push now. Still we rise.
-
-</td></tr></table>
-<!-- TIP-END -->'''
-          new_readme = re.sub(r'<!-- TIP-START -->.*?<!-- TIP-END -->', new_section, readme, flags=re.DOTALL)
-          open('README.md','w').write(new_readme)
-          "
+      - name: Update README
+        run: python3 update_tip.py
 
       - name: Commit
         run: |
           git config user.name "pappycodes"
           git config user.email "abrahamrodgers2@gmail.com"
           git add README.md
-          git commit -m "chore: daily tip for $(date +%F)" || exit 0
+          git commit -m "chore: pit wall tip for $(date +%F)" || exit 0
           git push
