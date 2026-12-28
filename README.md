@@ -5,11 +5,11 @@
 <!-- TIP-START -->
 <table align="center"><tr><td align="center" width="700">
 
-### MERCEDES-AMG PETRONAS | LAP 361
+### MERCEDES-AMG PETRONAS | LAP 362
 
-#### 27 December 2026
+#### 28 December 2026
 
-> *Every tenth counts. In F1 and in code. That 200ms you save matters.*
+> *Culture eats strategy for breakfast. A good team culture ships better than a genius alone.*
 
 **— Toto Wolff**
 
