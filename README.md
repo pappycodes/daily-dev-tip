@@ -5,13 +5,13 @@
 <!-- TIP-START -->
 <table align="center"><tr><td align="center" width="700">
 
-### MERCEDES-AMG PETRONAS | LAP 362
+### MERCEDES-AMG PETRONAS | LAP 363
 
-#### 28 December 2026
+#### 29 December 2026
 
-> *Culture eats strategy for breakfast. A good team culture ships better than a genius alone.*
+> *Downforce vs straight-line speed is a trade-off. Speed vs maintainability is a trade-off. Choose wisely.*
 
-**— Toto Wolff**
+**— Mercedes-AMG Petronas**
 
 📻 **Team Radio:** Box, box. Tip delivered. Push now. Still we rise.
 
