@@ -5,13 +5,13 @@
 <!-- TIP-START -->
 <table align="center"><tr><td align="center" width="700">
 
-### MERCEDES-AMG PETRONAS | LAP 363
+### MERCEDES-AMG PETRONAS | LAP 364
 
-#### 29 December 2026
+#### 30 December 2026
 
-> *Downforce vs straight-line speed is a trade-off. Speed vs maintainability is a trade-off. Choose wisely.*
+> *If you don't believe you can do it, you won't. Confidence is half the commit.*
 
-**— Mercedes-AMG Petronas**
+**— Lewis Hamilton**
 
 📻 **Team Radio:** Box, box. Tip delivered. Push now. Still we rise.
 
