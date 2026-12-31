@@ -5,13 +5,13 @@
 <!-- TIP-START -->
 <table align="center"><tr><td align="center" width="700">
 
-### MERCEDES-AMG PETRONAS | LAP 364
+### MERCEDES-AMG PETRONAS | LAP 365
 
-#### 30 December 2026
+#### 31 December 2026
 
-> *If you don't believe you can do it, you won't. Confidence is half the commit.*
+> *Don't be afraid to change direction if the data says so. Pivot the architecture if telemetry says so.*
 
-**— Lewis Hamilton**
+**— Toto Wolff**
 
 📻 **Team Radio:** Box, box. Tip delivered. Push now. Still we rise.
 
