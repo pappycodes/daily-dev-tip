@@ -5,9 +5,9 @@
 <!-- TIP-START -->
 <table align="center"><tr><td align="center" width="700">
 
-### MERCEDES-AMG PETRONAS | LAP 365
+### MERCEDES-AMG PETRONAS | LAP 1
 
-#### 31 December 2026
+#### 01 January 2027
 
 > *Don't be afraid to change direction if the data says so. Pivot the architecture if telemetry says so.*
 
