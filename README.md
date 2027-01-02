@@ -5,11 +5,11 @@
 <!-- TIP-START -->
 <table align="center"><tr><td align="center" width="700">
 
-### MERCEDES-AMG PETRONAS | LAP 1
+### MERCEDES-AMG PETRONAS | LAP 2
 
-#### 01 January 2027
+#### 02 January 2027
 
-> *Don't be afraid to change direction if the data says so. Pivot the architecture if telemetry says so.*
+> *Stay humble, stay hungry. The moment you think you know everything, you stop learning.*
 
 **— Toto Wolff**
 
